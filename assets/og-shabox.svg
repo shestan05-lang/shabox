@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#1A1714"/>
+  <rect width="1200" height="630" fill="url(#g)"/>
+  <defs>
+    <radialGradient id="g" cx="78%" cy="12%" r="80%">
+      <stop offset="0%" stop-color="#FF5A1F" stop-opacity="0.35"/>
+      <stop offset="55%" stop-color="#1A1714" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <text x="80" y="150" font-family="Arial, sans-serif" font-size="30" fill="#FFB020" font-weight="800" letter-spacing="4">ШАBOX · ГОТОВЫЙ ШАШЛЫЧНЫЙ НАБОР</text>
+  <text x="80" y="280" font-family="Arial, sans-serif" font-size="84" fill="#F7EFE3" font-weight="800">Шашлык там,</text>
+  <text x="80" y="380" font-family="Arial, sans-serif" font-size="84" fill="#FF5A1F" font-weight="800">где вы захотите</text>
+  <text x="80" y="460" font-family="Arial, sans-serif" font-size="32" fill="#A89C8E">Без мангала, без закупок, без долгой подготовки</text>
+  <g transform="translate(820,470)">
+    <rect x="0" y="0" width="300" height="70" rx="35" fill="#FF5A1F"/>
+    <text x="150" y="46" font-family="Arial, sans-serif" font-size="28" fill="#1A1714" font-weight="800" text-anchor="middle">Заказать набор</text>
+  </g>
+</svg>
